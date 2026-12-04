@@ -1,2 +1,2 @@
 # My_classs
-My srudents management sestym 
+My srudents management sjjestym 
